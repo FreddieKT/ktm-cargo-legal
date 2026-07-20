@@ -1,22 +1,7 @@
-# KTM Cargo Legal Pages
+# ⚠️ MOVED
 
-Public legal and policy pages for KTM Cargo's Facebook/Meta app review requirements.
+KTM Cargo legal pages have moved to the main monorepo:
 
-## Purpose
+→ **https://github.com/FreddieKT/ktm-cargo/tree/main/apps/legal-pages**
 
-This repository exists to host the public policy URLs required when connecting KTM Cargo business tooling to Facebook/Meta services.
-
-## Pages
-
-- `privacy.html` — Privacy policy
-- `terms.html` — Terms of service
-- `data-deletion.html` — Data deletion instructions
-- `index.html` — Landing/index page
-
-## Repository role
-
-- **Visibility:** Public by requirement
-- **Business:** KTM Cargo
-- **Use case:** Facebook/Meta app policy compliance
-
-This is a support repository, not the main KTM Cargo application source.
+This repo is archived. Please update any Meta/Facebook app review URLs to point to the new location.
